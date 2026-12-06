@@ -28,6 +28,21 @@
 - 📫 Reach me at **didapatria3@gmail.com**
 - 🌐 Portfolio: https://didapatria.vercel.app
 
+## Currently Building
+
+### [MRT3D Sim](https://github.com/mrt3d-sim) — Browser-Based 3D Railway Station Simulation
+
+An independent personal project I'm developing: a browser-based 3D simulation of an MRT Jakarta station with a live operations dashboard. Trains run on both platforms to the real public timetable, crowds build up at peak hours, and every train, platform and facility can be clicked for live stats, crowding and alerts. The 3D view and the dashboard stay in sync because both read one simulated world.
+
+Phase 1 (Bundaran HI Bank Jakarta station) is complete; more stations are planned.
+
+**Stack:** Go · Gin · RabbitMQ · PostgreSQL · WebSocket · React · TypeScript · React Three Fiber · Astro · Blender
+
+- 🔗 [MRT3D Sim GitHub organization](https://github.com/mrt3d-sim)
+- 📄 [MRT3D Sim project overview on my portfolio](https://didapatria.vercel.app/projects/mrt3d-sim)
+
+> MRT3D Sim is an independent personal concept/demo project and is not an official product of PT MRT Jakarta (Perseroda). All operational data is simulated.
+
 ## Github Statistics
 <div align="left"> 
   <a href="https://github.com/didapatria">
