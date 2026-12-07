@@ -2,7 +2,7 @@
 <div>
   <div>My name is <b>Adinda Fadhil Patria</b>, but you can call me <b>Dida</b>.</div>
   <div>
-    <span>I'm a <b>Software Engineer</b> from South Jakarta, Jakarta, Indonesia. </span>
+    <span>I'm a <b>Software Engineer</b> from Central Jakarta, Jakarta, Indonesia. </span>
     <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/1280px-Flag_of_Indonesia.svg.png" alt="Indonesian Flag" width="20"/>
   </div>
 </div>
@@ -21,6 +21,7 @@
 - 💼 Software Engineer focused on enterprise web applications, backend systems, and internal platforms.
 - 🚆 Currently building internal enterprise applications using React, Express.js, JavaScript, Material UI, Redux, and PostgreSQL.
 - ⚡ Experienced with React, Next.js, Vue.js, Angular, Laravel, Node.js, Express.js, TypeScript, and SQL databases.
+- 🧪 In independent projects: Go, Gin, RabbitMQ, WebSocket, Three.js / React Three Fiber, and Astro (MRT3D Sim); Flask and TensorFlow (Ruas, my thesis: [frontend](https://github.com/didapatria/fe_ruas_client) · [backend](https://github.com/didapatria/be_ruas_server)).
 - 🏗️ Passionate about clean architecture, scalable systems, API design, and maintainable code.
 - 🌱 Always learning software engineering best practices and modern technologies.
 - 🎓 Bachelor's Degree in Informatics Engineering from [Universitas Pasundan](https://www.unpas.ac.id/).
@@ -54,5 +55,5 @@ Phase 1 (Bundaran HI Bank Jakarta station) is complete; more stations are planne
 
 ## Languages & Tools
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,angular,vue,nodejs,express,laravel,php,prisma,mysql,postgres,redis,firebase,redux,tailwind,materialui,vite,docker,git,github,githubactions,postman,vitest,jest,npm,linux,figma,html,css" />
+  <img src="https://skillicons.dev/icons?i=js,ts,go,php,python,react,nextjs,angular,vue,astro,nodejs,express,laravel,flask,prisma,mysql,postgres,rabbitmq,firebase,redux,tailwind,materialui,vite,threejs,blender,tensorflow,docker,git,github,githubactions,vercel,postman,vitest,jest,npm,linux,figma,html,css" />
 </div>
