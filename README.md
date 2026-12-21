@@ -28,7 +28,7 @@
 - 🎓 Bachelor's Degree in Informatics Engineering from [Universitas Pasundan](https://www.unpas.ac.id/).
 - 🚀 Building side projects to explore modern architectures and engineering practices.
 - 📫 Reach me at **didapatria3@gmail.com**
-- 🌐 Portfolio: https://didapatria.vercel.app
+- 🌐 Portfolio: https://didapatria.com
 
 ## Featured Project
 
@@ -44,7 +44,7 @@ Phase 1 (Bundaran HI station) is complete and live, with sign-in, roles and a sm
 
 - 🌐 [Open the live site](https://mrt3d.didapatria.com)
 - 🔗 [MRT3D Sim GitHub organization](https://github.com/mrt3d-sim)
-- 📄 [MRT3D Sim project overview on my portfolio](https://didapatria.vercel.app/projects/mrt3d-sim)
+- 📄 [MRT3D Sim project overview on my portfolio](https://didapatria.com/projects/mrt3d-sim)
 
 > Concept/demo — not an official MRT Jakarta product. All operational data is simulated.
 
